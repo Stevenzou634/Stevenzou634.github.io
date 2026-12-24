@@ -360,3 +360,12 @@ svg.icon {
     padding: 20px;
   }
 }
+
+.project-img {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  margin: 16px auto;
+  border-radius: 8px;
+}
